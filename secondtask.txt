@@ -1,0 +1,20 @@
+--Answer the questions: 
+
+Given bracket sequence: [((())()(())]]
+
+1) Can this sequence be considered correct? 
+2) If the answer to the previous question is “no”, then what needs to be changed in it to make it correct? 
+
+Answer: 
+
+1) No this sequence isn't correct. 
+	- The number of opening and closing square brackets does not match.
+	- It ends with two closing square brackets "]]", but there is only one opening "[" at the beginning.
+	- One closing ")" is missing.
+
+2) To make the sequence correct you need to:
+	- Remove the extra closing square bracket "]" at the end.
+	- Add one closing round bracket ")".
+
+Corrected version:
+[((())()(()))]
